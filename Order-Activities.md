@@ -173,7 +173,7 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <entity-engine-xml>
-	<!--Order header→
+	<!--Order header  -->
 
 	<OrderHeader createdBy="jhon12" createdStamp="2024-02-05 11:06:30.0" createdTxStamp="2024-02-05 11:06:30.0" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" lastUpdatedStamp="2024-02-05 15:40:14.228" lastUpdatedTxStamp="2024-02-05 15:40:14.228" orderDate="2024-02-05 00:00:00.0" orderId="HWMDEMO1003" orderTypeId="SALES_ORDER" productStoreId="9000" statusId="ORDER_COMPLETED"/>
 
