@@ -150,7 +150,7 @@
 
 ```
 
-### Activity 4
+## Activity 4
 * Order Id: HWMDEMO1003
 * Order Status: Completed
 * Order Items: any two products from catalog.
