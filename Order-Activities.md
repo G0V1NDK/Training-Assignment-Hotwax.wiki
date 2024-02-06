@@ -97,6 +97,7 @@
   <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1001" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00002"/>
 <!-- Order Payment Preference -->
   <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1001" orderItemSeqId="101" orderPaymentPreferenceId="pay1001" paymentMethodId="10030" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00002" statusId="PAYMENT_SETTLED"/>
+<OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1001" orderItemSeqId="102" orderPaymentPreferenceId="pay1001" paymentMethodId="10030" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00002" statusId="PAYMENT_SETTLED"/>
 </entity-engine-xml>   
 
 ```
@@ -135,9 +136,11 @@
 
   <!-- Order Item Ship Group Assoc -->
   <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1002" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00003"/>
+  <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1002" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00003"/>
 
 <!-- Order Payment Preference -->
   <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1002" orderItemSeqId="101" orderPaymentPreferenceId="pay1003" paymentMethodId="cash102" paymentMethodTypeId="CASH" shipGroupSeqId="00003" statusId="PAYMENT_NOT_RECEIVED"/>
+  <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1002" orderItemSeqId="102" orderPaymentPreferenceId="pay1003" paymentMethodId="cash102" paymentMethodTypeId="CASH" shipGroupSeqId="00003" statusId="PAYMENT_NOT_RECEIVED"/>
   </entity-engine-xml>   
 
 ```
@@ -197,6 +200,7 @@
 
 	<!-- Order Payment Preference -->
 	<OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1003" orderItemSeqId="101" orderPaymentPreferenceId="pay1004" paymentMethodId="10031" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00004" statusId="PAYMENT_SETTLED"/>
+	<OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1003" orderItemSeqId="102" orderPaymentPreferenceId="pay1004" paymentMethodId="10031" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00004" statusId="PAYMENT_SETTLED"/>
 
 <!--shipment-->
     <Shipment createdStamp="2024-02-06 14:42:26.872" createdTxStamp="2024-02-06 14:42:26.867" lastUpdatedStamp="2024-02-06 14:42:26.872" lastUpdatedTxStamp="2024-02-06 14:42:26.867" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
