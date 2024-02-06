@@ -1,0 +1,211 @@
+# Order Activity(GITHUB)
+
+## Activity 1
+- Order Id: HWMDEMO1000
+- Order Status: Created
+- Order Items: any two products from catalog.
+- Order Items Status: Created
+- Customer Name: Mark Tailor
+- Shipping Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+- Phone: 877.736.4080
+- Email Address: mark.tailor@hotwaxmedia.com
+- Shipping Method: UPS Ground
+- Billing Method: Credit Card - Visa 4111 1111 1111 1111
+- Billing Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+
+### Party
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <Party createdByUserLogin="admin" createdDate="2024-01-23 10:17:04.18" createdStamp="2024-01-23 10:17:04.181" createdTxStamp="2024-01-23 10:17:04.18" lastModifiedByUserLogin="admin" lastModifiedDate="2024-01-23 10:17:04.18" lastUpdatedStamp="2024-02-01 20:33:23.334" lastUpdatedTxStamp="2024-02-01 20:33:23.164" partyId="10022" partyTypeId="PERSON" preferredCurrencyUomId="USD" statusId="PARTY_ENABLED"/> </entity-engine-xml>
+```
+### Person
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <Person createdStamp="2024-01-23 10:17:04.191" createdTxStamp="2024-01-23 10:17:04.18" firstName="Mark" lastName="Tailor" lastUpdatedStamp="2024-02-01 20:33:23.323" lastUpdatedTxStamp="2024-02-01 20:33:23.164" oldMaritalStatus="Y" partyId="10022"/> </entity-engine-xml>
+```
+### Order Header
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderHeader createdBy="jhon12" createdStamp="2024-02-05 11:06:30.0" createdTxStamp="2024-02-05 11:06:30.0" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" lastUpdatedStamp="2024-02-05 15:40:14.228" lastUpdatedTxStamp="2024-02-05 15:40:14.228" orderDate="2024-02-05 00:00:00.0" orderId="HWMDEMO1000" orderTypeId="SALES_ORDER" productStoreId="9000" statusId="ORDER_CREATED"/> </entity-engine-xml>
+```
+
+### Order Role
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderRole createdStamp="2024-02-05 15:55:38.536" createdTxStamp="2024-02-05 15:55:38.533" lastUpdatedStamp="2024-02-05 15:55:38.536" lastUpdatedTxStamp="2024-02-05 15:55:38.533" orderId="HWMDEMO1000" partyId="10022" roleTypeId="BILL_TO_CUSTOMER"/> </entity-engine-xml>
+```
+### Order Item
+- Item-1
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:44:55.412" lastUpdatedTxStamp="2024-02-05 15:44:55.379" orderId="HWMDEMO1000" orderItemSeqId="101" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="10013" quantity="2.000000" statusId="ITEM_CREATED" unitPrice="920.000"/> </entity-engine-xml>
+```
+- Item - 2
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:48:22.908" lastUpdatedTxStamp="2024-02-05 15:48:22.9" orderId="HWMDEMO1000" orderItemSeqId="102" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="iph101" quantity="2.000000" statusId="ITEM_CREATED" unitPrice="920.000"/> </entity-engine-xml>
+```
+### Order Item Ship Group Assoc
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1000" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00001"/>
+<OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1000" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00001"/>
+</entity-engine-xml>
+```
+### Order Item Ship Group
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="10040" createdStamp="2024-02-05 18:00:17.0" createdTxStamp="2024-02-05 18:00:17.0" isGift="N" lastUpdatedStamp="2024-02-05 18:33:43.782" lastUpdatedTxStamp="2024-02-05 18:33:43.777" maySplit="N" orderId="HWMDEMO1000" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/> </entity-engine-xml>
+```
+### Order Payment Preference
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>     <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1000" orderItemSeqId="101" orderPaymentPreferenceId="pay1000" paymentMethodId="10021" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00001" statusId="PAYMENT_SETTLED"/> <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1000" orderItemSeqId="102" orderPaymentPreferenceId="pay1000" paymentMethodId="10021" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00001" statusId="PAYMENT_SETTLED"/></entity-engine-xml>
+```
+
+## Activity 2
+- Order Id: HWMDEMO1001
+- Order Status: Approved
+- Order Items: any two products from catalog.
+- Order Items Status: Approved
+- Customer Name: Mark Tailor
+- Shipping Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+- Phone: 877.736.4080
+- Email Address: mark.tailor@hotwaxmedia.com
+- Shipping Method: UPS Ground
+- Billing Method: Credit Card - Discover
+- Billing Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+
+```xml
+
+<!-- Party-->
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>   
+<Party createdByUserLogin="admin" createdDate="2024-01-23 10:17:04.18" createdStamp="2024-01-23 10:17:04.181" createdTxStamp="2024-01-23 10:17:04.18" lastModifiedByUserLogin="admin" lastModifiedDate="2024-01-23 10:17:04.18" lastUpdatedStamp="2024-02-01 20:33:23.334" lastUpdatedTxStamp="2024-02-01 20:33:23.164" partyId="10022" partyTypeId="PERSON" preferredCurrencyUomId="USD" statusId="PARTY_ENABLED"/>
+<!-- Person -->
+  <Person createdStamp="2024-01-23 10:17:04.191" createdTxStamp="2024-01-23 10:17:04.18" firstName="Mark" lastName="Tailor" lastUpdatedStamp="2024-02-01 20:33:23.323" lastUpdatedTxStamp="2024-02-01 20:33:23.164" oldMaritalStatus="Y" partyId="10022"/>
+<!--Order header-->
+  <OrderHeader createdBy="jhon12" createdStamp="2024-02-05 11:06:30.0" createdTxStamp="2024-02-05 11:06:30.0" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" lastUpdatedStamp="2024-02-05 15:40:14.228" lastUpdatedTxStamp="2024-02-05 15:40:14.228" orderDate="2024-02-05 00:00:00.0" orderId="HWMDEMO1001" orderTypeId="SALES_ORDER" productStoreId="9000" statusId="ORDER_APPROVED"/>
+<!-- Order Role -->
+  <OrderRole createdStamp="2024-02-05 15:55:38.536" createdTxStamp="2024-02-05 15:55:38.533" lastUpdatedStamp="2024-02-05 15:55:38.536" lastUpdatedTxStamp="2024-02-05 15:55:38.533" orderId="HWMDEMO1001" partyId="10022" roleTypeId="BILL_TO_CUSTOMER"/>
+<!-- Order Item -->
+<!-- Item-1 -->
+  <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:44:55.412" lastUpdatedTxStamp="2024-02-05 15:44:55.379" orderId="HWMDEMO1001" orderItemSeqId="101" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="10013" quantity="2.000000" statusId="ITEM_APPROVED" unitPrice="920.000"/>
+<!-- Item - 2 -->
+  <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:48:22.908" lastUpdatedTxStamp="2024-02-05 15:48:22.9" orderId="HWMDEMO1001" orderItemSeqId="102" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="iph101" quantity="2.000000" statusId="ITEM_APPROVED" unitPrice="920.000"/>
+<!-- Order Item Ship Group -->
+  <OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="10040" createdStamp="2024-02-05 18:00:17.0" createdTxStamp="2024-02-05 18:00:17.0" isGift="N" lastUpdatedStamp="2024-02-05 18:33:43.782" lastUpdatedTxStamp="2024-02-05 18:33:43.777" maySplit="N" orderId="HWMDEMO1001" shipGroupSeqId="00002" shipmentMethodTypeId="GROUND"/>
+  <!-- Order Item Ship Group Assoc -->
+  <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1001" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00002"/>
+  <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1001" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00002"/>
+<!-- Order Payment Preference -->
+  <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1001" orderItemSeqId="101" orderPaymentPreferenceId="pay1001" paymentMethodId="10030" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00002" statusId="PAYMENT_SETTLED"/>
+</entity-engine-xml>   
+
+```
+
+## Activity 3
+- Order Id: HWMDEMO1002
+- Order Status: Cancelled
+- Order Items: any two products from catalog.
+- Order Items Status: Cancelled
+- Customer Name: Mark Tailor
+- Shipping Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+- Phone: 877.736.4080
+- Email Address: mark.tailor@hotwaxmedia.com
+- Shipping Method: FEDEX Ground
+- Billing Method: COD
+- Billing Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
+- Zip: 84101
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><entity-engine-xml>   
+<!--Order header-->
+  <OrderHeader createdBy="jhon12" createdStamp="2024-02-05 11:06:30.0" createdTxStamp="2024-02-05 11:06:30.0" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" lastUpdatedStamp="2024-02-05 15:40:14.228" lastUpdatedTxStamp="2024-02-05 15:40:14.228" orderDate="2024-02-05 00:00:00.0" orderId="HWMDEMO1002" orderTypeId="SALES_ORDER" productStoreId="9000" statusId="ORDER_CANCELLED"/>
+
+<!-- Order Role -->
+  <OrderRole createdStamp="2024-02-05 15:55:38.536" createdTxStamp="2024-02-05 15:55:38.533" lastUpdatedStamp="2024-02-05 15:55:38.536" lastUpdatedTxStamp="2024-02-05 15:55:38.533" orderId="HWMDEMO1002" partyId="10022" roleTypeId="BILL_TO_CUSTOMER"/>
+
+<!-- Order Item -->
+<!-- Item-1 -->
+  <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:44:55.412" lastUpdatedTxStamp="2024-02-05 15:44:55.379" orderId="HWMDEMO1002" orderItemSeqId="101" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="10013" quantity="2.000000" statusId="ITEM_CANCELLED" unitPrice="920.000"/>
+<!-- Item - 2 -->
+  <OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:48:22.908" lastUpdatedTxStamp="2024-02-05 15:48:22.9" orderId="HWMDEMO1002" orderItemSeqId="102" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="iph101" quantity="2.000000" statusId="ITEM_CANCELLED" unitPrice="920.000"/>
+
+<!-- Order Item Ship Group -->
+  <OrderItemShipGroup carrierPartyId="FEDEX" carrierRoleTypeId="CARRIER" contactMechId="10040" createdStamp="2024-02-05 18:00:17.0" createdTxStamp="2024-02-05 18:00:17.0" isGift="N" lastUpdatedStamp="2024-02-05 18:33:43.782" lastUpdatedTxStamp="2024-02-05 18:33:43.777" maySplit="N" orderId="HWMDEMO1002" shipGroupSeqId="00003" shipmentMethodTypeId="GROUND"/>
+
+  <!-- Order Item Ship Group Assoc -->
+  <OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1002" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00003"/>
+
+<!-- Order Payment Preference -->
+  <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1002" orderItemSeqId="101" orderPaymentPreferenceId="pay1003" paymentMethodId="cash102" paymentMethodTypeId="CASH" shipGroupSeqId="00003" statusId="PAYMENT_NOT_RECEIVED"/>
+  </entity-engine-xml>   
+
+```
+
+### Activity 4
+* Order Id: HWMDEMO1003
+* Order Status: Completed
+* Order Items: any two products from catalog.
+* Order Items Status: Completed
+* Customer Name: Mark Tailor
+* Shipping Address:
+* HotWax Media Inc.
+* 307 W 200 S
+* Suite 4003
+* Salt Lake City, UT
+* Zip: 84101
+* Phone: 888.405.2667
+* Email Address: [mark.tailor@hotwaxmedia.com](mailto:mark.tailor@hotwaxmedia.com)
+* Shipping Method: UPS Ground
+* Billing Method: Credit Card - AMEX
+* Billing Address:
+* HotWax Media Inc.
+* 307 W 200 S
+* Suite 4003
+* Salt Lake City, UT
+* Zip: 84101
+* Phone: 888.405.2667
+
+* OrderShipment:
+* shipmentId: HwmDemo1000
+
+```xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<entity-engine-xml>
+	<!--Order header→
+
+	<OrderHeader createdBy="jhon12" createdStamp="2024-02-05 11:06:30.0" createdTxStamp="2024-02-05 11:06:30.0" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" lastUpdatedStamp="2024-02-05 15:40:14.228" lastUpdatedTxStamp="2024-02-05 15:40:14.228" orderDate="2024-02-05 00:00:00.0" orderId="HWMDEMO1003" orderTypeId="SALES_ORDER" productStoreId="9000" statusId="ORDER_COMPLETED"/>
+
+	<!-- Order Role -->
+	<OrderRole createdStamp="2024-02-05 15:55:38.536" createdTxStamp="2024-02-05 15:55:38.533" lastUpdatedStamp="2024-02-05 15:55:38.536" lastUpdatedTxStamp="2024-02-05 15:55:38.533" orderId="HWMDEMO1003" partyId="10022" roleTypeId="BILL_TO_CUSTOMER"/>
+
+	<!-- Order Item -->
+	<!-- Item-1 -->
+	<OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:44:55.412" lastUpdatedTxStamp="2024-02-05 15:44:55.379" orderId="HWMDEMO1003" orderItemSeqId="101" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="10013" quantity="2.000000" statusId="ITEM_COMPLETED" unitPrice="920.000"/>
+	<!-- Item - 2 -->
+	<OrderItem createdStamp="2024-02-05 11:12:05.0" createdTxStamp="2024-02-05 11:12:05.0" lastUpdatedStamp="2024-02-05 15:48:22.908" lastUpdatedTxStamp="2024-02-05 15:48:22.9" orderId="HWMDEMO1003" orderItemSeqId="102" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="10000" productCategoryId="ID101" productId="iph101" quantity="2.000000" statusId="ITEM_COMPLETED" unitPrice="920.000"/>
+
+	<!-- Order Item Ship Group -->
+	<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="10051" createdStamp="2024-02-05 18:00:17.0" createdTxStamp="2024-02-05 18:00:17.0" isGift="N" lastUpdatedStamp="2024-02-05 18:33:43.782" lastUpdatedTxStamp="2024-02-05 18:33:43.777" maySplit="N" orderId="HWMDEMO1003" shipGroupSeqId="00004" shipmentMethodTypeId="GROUND"/>
+
+	<!-- Order Item Ship Group Assoc -->
+	<!--item-1-->
+	<OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1003" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00004"/>
+	<!--item-2-->
+	<OrderItemShipGroupAssoc createdStamp="2024-02-05 19:16:12.396" createdTxStamp="2024-02-05 19:16:12.394" lastUpdatedStamp="2024-02-05 19:16:12.396" lastUpdatedTxStamp="2024-02-05 19:16:12.394" orderId="HWMDEMO1003" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00004"/>
+
+	<!-- Order Payment Preference -->
+	<OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1003" orderItemSeqId="101" orderPaymentPreferenceId="pay1004" paymentMethodId="10031" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00004" statusId="PAYMENT_SETTLED"/>
+
+<!--shipment-->
+    <Shipment createdStamp="2024-02-06 14:42:26.872" createdTxStamp="2024-02-06 14:42:26.867" lastUpdatedStamp="2024-02-06 14:42:26.872" lastUpdatedTxStamp="2024-02-06 14:42:26.867" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
+    
+<!--order shipment-->
+<OrderShipment createdStamp="2024-02-06 14:51:11.0" createdTxStamp="2024-02-06 14:51:11.0" lastUpdatedStamp="2024-02-06 15:01:15.717" lastUpdatedTxStamp="2024-02-06 15:01:15.716" orderId="HWMDEMO1003" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
+
+<OrderShipment createdStamp="2024-02-06 14:51:11.0" createdTxStamp="2024-02-06 14:51:11.0" lastUpdatedStamp="2024-02-06 15:01:15.717" lastUpdatedTxStamp="2024-02-06 15:01:15.716" orderId="HWMDEMO1003" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
+    
+</entity-engine-xml>
+
+```
