@@ -64,6 +64,9 @@
  <CreditCard cardNumber="4111111111111111" cardType="CCT_VISA" contactMechId="10040" createdStamp="2024-02-05 10:53:14.245" createdTxStamp="2024-02-05 10:53:14.217" expireDate="02/2028" firstNameOnCard="Mark" lastNameOnCard="Tailor" lastUpdatedStamp="2024-02-05 10:53:14.245" lastUpdatedTxStamp="2024-02-05 10:53:14.217" paymentMethodId="10021" titleOnCard="Mr."/>
 ```
 
+![image](https://github.com/G0V1NDK/Training-Assignment-Hotwax/assets/83280091/f2d1a939-56ea-4365-8c7a-c267903cf30b)
+
+
 ## Activity 2
 - Order Id: HWMDEMO1001
 - Order Status: Approved
@@ -103,6 +106,12 @@
 <!-- Order Payment Preference -->
   <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1001" orderItemSeqId="101" orderPaymentPreferenceId="pay1001" paymentMethodId="10030" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00002" statusId="PAYMENT_SETTLED"/>
 <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1001" orderItemSeqId="102" orderPaymentPreferenceId="pay1001" paymentMethodId="10030" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00002" statusId="PAYMENT_SETTLED"/>
+
+<!-- Order Contact Mech -->
+<OrderContactMech contactMechId="10030" contactMechPurposeTypeId="SHIPPING_LOCATION" createdStamp="2024-02-06 18:40:40.749" createdTxStamp="2024-02-06 18:40:40.742" lastUpdatedStamp="2024-02-06 18:40:40.749" lastUpdatedTxStamp="2024-02-06 18:40:40.742" orderId="HWMDEMO1001"/> 
+
+<!-- Credit Card -->
+ <CreditCard cardNumber="6011111111111117" cardType="CCT_DISCOVER" contactMechId="10040" createdStamp="2024-02-05 19:52:47.942" createdTxStamp="2024-02-05 19:52:47.882" expireDate="04/2027" firstNameOnCard="Mark" lastNameOnCard="Tailor" lastUpdatedStamp="2024-02-05 19:52:47.942" lastUpdatedTxStamp="2024-02-05 19:52:47.882" paymentMethodId="10030" titleOnCard="Mr."/>
 </entity-engine-xml>   
 
 ```
@@ -110,7 +119,7 @@
 ## Activity 3
 - Order Id: HWMDEMO1002
 - Order Status: Cancelled
-- Order Items: any two products from catalog.
+- Order Items: any two products from the catalog.
 - Order Items Status: Cancelled
 - Customer Name: Mark Tailor
 - Shipping Address: HotWax Media Inc. 136 S MAIN ST #A200 Salt Lake City, UT, USA
