@@ -124,6 +124,7 @@
 </entity-engine-xml>   
 
 ```
+![image](https://github.com/G0V1NDK/Training-Assignment-Hotwax/assets/83280091/10073cdd-94dc-45b2-b1a0-c98e0c45f9bb)
 
 ## Activity 3
 - Order Id: HWMDEMO1002
@@ -173,9 +174,9 @@
 <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1002" orderItemSeqId="102" orderPaymentPreferenceId="pay1003" paymentMethodId="cash102" paymentMethodTypeId="CASH" shipGroupSeqId="00003" statusId="PAYMENT_NOT_RECEIVED"/>
 </entity-engine-xml>   
 
-
-
 ```
+![image](https://github.com/G0V1NDK/Training-Assignment-Hotwax/assets/83280091/a1a95c25-930a-4d0b-9293-d433715f9cf1)
+
 
 ## Activity 4
 * Order Id: HWMDEMO1003
@@ -233,12 +234,19 @@
 <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1003" orderItemSeqId="101" orderPaymentPreferenceId="pay1004" paymentMethodId="10031" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00004" statusId="PAYMENT_SETTLED"/>
 <OrderPaymentPreference createdStamp="2024-02-05 19:10:47.165" createdTxStamp="2024-02-05 19:10:47.164" lastUpdatedStamp="2024-02-05 19:10:47.165" lastUpdatedTxStamp="2024-02-05 19:10:47.164" orderId="HWMDEMO1003" orderItemSeqId="102" orderPaymentPreferenceId="pay1004" paymentMethodId="10031" paymentMethodTypeId="CREDIT_CARD" shipGroupSeqId="00004" statusId="PAYMENT_SETTLED"/>
 
+<!-- order contact mech -->
+<OrderContactMech contactMechId="10051" contactMechPurposeTypeId="SHIPPING_LOCATION" createdStamp="2024-02-07 14:31:42.835" createdTxStamp="2024-02-07 14:31:42.827" lastUpdatedStamp="2024-02-07 14:31:42.835" lastUpdatedTxStamp="2024-02-07 14:31:42.827" orderId="HWMDEMO1002"/> 
+<OrderContactMech contactMechId="10052" contactMechPurposeTypeId="SHIPPING_LOCATION" createdStamp="2024-02-07 14:31:49.372" createdTxStamp="2024-02-07 14:31:49.372" lastUpdatedStamp="2024-02-07 14:31:49.372" lastUpdatedTxStamp="2024-02-07 14:31:49.372" orderId="HWMDEMO1002"/>
+
 <!--shipment-->
 <Shipment createdStamp="2024-02-06 14:42:26.872" createdTxStamp="2024-02-06 14:42:26.867" lastUpdatedStamp="2024-02-06 14:42:26.872" lastUpdatedTxStamp="2024-02-06 14:42:26.867" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
 
 <!--order shipment-->
 <OrderShipment createdStamp="2024-02-06 14:51:11.0" createdTxStamp="2024-02-06 14:51:11.0" lastUpdatedStamp="2024-02-06 15:01:15.717" lastUpdatedTxStamp="2024-02-06 15:01:15.716" orderId="HWMDEMO1003" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
-
 <OrderShipment createdStamp="2024-02-06 14:51:11.0" createdTxStamp="2024-02-06 14:51:11.0" lastUpdatedStamp="2024-02-06 15:01:15.717" lastUpdatedTxStamp="2024-02-06 15:01:15.716" orderId="HWMDEMO1003" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
 
+<!-- credit Card -->
+<CreditCard cardNumber="378282246310005" cardType="CCT_AMERICANEXPRESS" contactMechId="10051" createdStamp="2024-02-06 12:10:09.721" createdTxStamp="2024-02-06 12:10:09.672" expireDate="04/2032" firstNameOnCard="Mark" lastNameOnCard="Tailor" lastUpdatedStamp="2024-02-06 12:10:09.721" lastUpdatedTxStamp="2024-02-06 12:10:09.672" paymentMethodId="10031" titleOnCard="Mr."/>
+
 ```
+![image](https://github.com/G0V1NDK/Training-Assignment-Hotwax/assets/83280091/26a521c3-4ace-4661-b780-ff3106c1af5b)
