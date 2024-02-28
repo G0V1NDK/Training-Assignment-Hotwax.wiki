@@ -240,13 +240,16 @@
 <!--shipment-->
 <Shipment primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
 
+<!-- Shipment Item -->
+<ShipmentItem shipmentId="HwmDemo1000" shipmentItemSeqId="S_ITEM_01" productId="10013" quantity="2.000000"  />
+<ShipmentItem shipmentId="HwmDemo1000" shipmentItemSeqId="S_ITEM_02" productId="iph101" quantity="2.000000"  />
+
 <!-- Shipment Contact Mech -->
 <ShipmentContactMech shipmentId ="HwmDemo1000" ShipmentContactMechTypeId="SHIP_TO_ADDRESS" contactMechId="10051" />
 
 <!--order shipment-->
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="101" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="102" quantity="2.000000" shipGroupSeqId="00004" shipmentId="HwmDemo1000" shipmentItemSeqId="si101"/> 
-
 
 ```
 ![image](https://github.com/G0V1NDK/Training-Assignment-Hotwax/assets/83280091/26a521c3-4ace-4661-b780-ff3106c1af5b)
